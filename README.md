@@ -4,17 +4,17 @@ Conway's Game of Life in the terminal, written in plain Python (3.10+).
 
 ## Run
 
-```
+```bash
 python main.py
 python main.py --pattern glider --width 40 --height 20 --fps 10
 ```
 
-Options: `--width`, `--height`, `--fps` (frames per second), `--pattern` (`random` or `glider`).
+Options: `--width`, `--height`, `--fps` (frames per second), `--pattern` (`random`, `glider`, or `pulsar`).
 Press Ctrl+C to stop. The game also stops when the board is empty or no longer changes.
 
 ## Test
 
-```
+```bash
 pip install pytest
 python -m pytest
 ```
